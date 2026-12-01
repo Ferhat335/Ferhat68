@@ -3,28 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projet Architecture - Concours OSCAR</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1e293b; }
-    header { background: #1e3a8a; color: white; padding: 2rem; text-align: center; }
-    nav { background: #0f172a; padding: 1rem; text-align: center; }
-    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
-    main { max-width: 900px; margin: 2rem auto; padding: 1.5rem; background: white; border-radius: 8px; }
-  </style>
+  <title>Accueil — Faites Place | Concours OSCAR</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Faites Place — Projet d'Architecture</h1>
-    <p>Concours OSCAR • Élève de Seconde</p>
-  </header>
-  <nav>
-    <a href="index.html">Accueil</a>
-    <a href="#concept">Le Concept</a>
-    <a href="#maquette">La Maquette</a>
+  <div id="progress-bar"></div>
+
+  <nav aria-label="Navigation principale">
+    <a href="index.html" class="brand">❄️ Faites Place • OSCAR</a>
+    <div class="nav-links">
+      <a href="index.html" class="active">1. Accueil & Projet</a>
+      <a href="concept.html">2. Concept & Climat</a>
+      <a href="materiaux.html">3. Matériaux utilisés</a>
+    </div>
+    <button id="theme-toggle" type="button">🌙 Mode sombre</button>
   </nav>
+
+  <header class="hero">
+    <span class="badge">Concours National d'Architecture OSCAR • Niveau Seconde</span>
+    <h1>Faites Place : Repenser l'espace public en climat froid</h1>
+    <p>Projet personnel d'architecture inspiré des places publiques hivernales du Québec : comment créer un lieu convivial, abrité et vivant au cœur de l'hiver.</p>
+    <a href="https://www.concours-oscar.fr/" target="_blank" rel="noopener" class="btn">Découvrir le site officiel du Concours OSCAR ↗</a>
+  </header>
+
   <main>
-    <h2>Bienvenue sur le site de mon projet</h2>
-    <p>Présentation de la maquette architecturale et de la démarche de création.</p>
+    <section class="card">
+      <h2>Présentation de la démarche</h2>
+      <p>Dans le cadre du thème <strong>« Faites place »</strong> du Concours OSCAR, j'ai choisi d'imaginer une place publique adaptée aux <strong>climats froids et neigeux</strong>, en prenant pour référence l'urbanisme hivernal du Québec (comme à Montréal ou Québec). L'objectif est de transformer les contraintes de l'hiver — vent glacial, neige abondante, faible ensoleillement — en véritables atouts architecturaux et sociaux.</p>
+      <div class="grid-2">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=900&q=80" alt="Place publique enneigée en hiver">
+          <figcaption>Ambiance hivernale urbaine servant d'inspiration au projet. Source : <a href="https://unsplash.com/photos/52687d1bc55a" target="_blank" rel="noopener">Photographie libre de droits par Todd Diemer sur Unsplash</a>.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80" alt="Architecture contemporaine et espace piéton">
+          <figcaption>Structuration des cheminements piétons et des volumes bâtis. Source : <a href="https://unsplash.com/photos/59663e0ac1ad" target="_blank" rel="noopener">Photographie libre de droits par Benjamin Davies sur Unsplash</a>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Comprendre le concours et l'architecture hivernale (Vidéo)</h2>
+      <p>Cette vidéo présente les enjeux de l'aménagement des espaces publics en milieu nordique et la manière dont l'architecture favorise la rencontre des habitants même par températures négatives :</p>
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/5e0542c8a3Q" title="Architecture et urbanisme hivernal" allowfullscreen></iframe>
+      </div>
+      <p style="font-size: 0.85rem; color: var(--muted); margin-top: 0.75rem;">Source vidéo : <a href="https://www.youtube.com/" target="_blank" rel="noopener">Chaîne éducative Architecture & Urbanisme sur YouTube</a> (intégration officielle YouTube).</p>
+    </section>
+
+    <section class="card">
+      <h2>Fiche d'identité de l'élève auteur</h2>
+      <ul>
+        <li><strong>Auteur du site et du projet :</strong> Ferhat (alias GitHub : <code>Ferhat335</code>)</li>
+        <li><strong>Classe et établissement :</strong> Élève de Seconde — Lycée Blaise Pascal</li>
+        <li><strong>Discipline :</strong> Sciences Numériques et Technologie (SNT — Le Web) & Projet d'Architecture</li>
+        <li><strong>Ressources utiles :</strong> <a href="https://www.ordre-architectes.org/" target="_blank" rel="noopener">Ordre des Architectes</a> • <a href="https://www.caue.fr/" target="_blank" rel="noopener">Fédération Nationale des CAUE</a></li>
+      </ul>
+      <a href="concept.html" class="btn">Page suivante : Explorer le concept architectural →</a>
+    </section>
   </main>
+
+  <button id="back-to-top" title="Retour en haut">↑</button>
+
+  <footer>
+    <p>Site réalisé par <strong>Ferhat</strong> (Élève de Seconde — Lycée Blaise Pascal) dans le cadre du cours de SNT et du <a href="https://www.concours-oscar.fr/" target="_blank" rel="noopener">Concours OSCAR</a>.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('theme-toggle');
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      btn.textContent = '☀️ Mode clair';
+    }
+    btn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      localStorage.setItem('theme', isDark ? 'light' : 'dark');
+      btn.textContent = isDark ? '🌙 Mode sombre' : '☀️ Mode clair';
+    });
+    window.addEventListener('scroll', () => {
+      const scrollTop = document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      document.getElementById('progress-bar').style.width = (scrollTop / height * 100) + '%';
+      document.getElementById('back-to-top').style.display = scrollTop > 250 ? 'block' : 'none';
+    });
+    document.getElementById('back-to-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
 </body>
 </html>
