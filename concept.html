@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Accueil — Faites Place | Concours OSCAR</title>
+  <title>Le Concept — Faites Place | Concours OSCAR</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,61 +12,73 @@
   <nav aria-label="Navigation principale">
     <a href="index.html" class="brand">❄️ Faites Place • OSCAR</a>
     <div class="nav-links">
-      <a href="index.html" class="active">1. Accueil & Projet</a>
-      <a href="concept.html">2. Concept & Climat</a>
+      <a href="index.html">1. Accueil & Projet</a>
+      <a href="concept.html" class="active">2. Concept & Climat</a>
       <a href="materiaux.html">3. Matériaux utilisés</a>
     </div>
     <button id="theme-toggle" type="button">🌙 Mode sombre</button>
   </nav>
 
   <header class="hero">
-    <span class="badge">Concours National d'Architecture OSCAR • Niveau Seconde</span>
-    <h1>Faites Place : Repenser l'espace public en climat froid</h1>
-    <p>Projet personnel d'architecture inspiré des places publiques hivernales du Québec : comment créer un lieu convivial, abrité et vivant au cœur de l'hiver.</p>
-    <a href="https://www.concours-oscar.fr/" target="_blank" rel="noopener" class="btn">Découvrir le site officiel du Concours OSCAR ↗</a>
+    <span class="badge">Étape 2 • Analyse Architecturale & Climatique</span>
+    <h1>Concevoir une place publique adaptée au grand froid</h1>
+    <p>Trois axes guident le dessin de la place : la protection contre les vents dominants, la valorisation de la lumière naturelle et la modularité été/hiver.</p>
   </header>
 
   <main>
     <section class="card">
-      <h2>Présentation de la démarche</h2>
-      <p>Dans le cadre du thème <strong>« Faites place »</strong> du Concours OSCAR, j'ai choisi d'imaginer une place publique adaptée aux <strong>climats froids et neigeux</strong>, en prenant pour référence l'urbanisme hivernal du Québec (comme à Montréal ou Québec). L'objectif est de transformer les contraintes de l'hiver — vent glacial, neige abondante, faible ensoleillement — en véritables atouts architecturaux et sociaux.</p>
+      <h2>Les 3 piliers du projet « Faites Place »</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Enjeu climatique</th>
+            <th>Réponse architecturale</th>
+            <th>Matériau et ambiance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Vents froids dominants</strong></td>
+            <td>Murets brise-vent courbes en pierre et pavillons semi-enterrés orientés plein sud.</td>
+            <td>Pierre brute claire et bois thermique chaleureux.</td>
+          </tr>
+          <tr>
+            <td><strong>Neige et verglas</strong></td>
+            <td>Toitures inclinées dirigeant la neige vers des jardins d'hiver et allées drainantes.</td>
+            <td>Dalles texturées antidérapantes et bassins gelés sécurisés.</td>
+          </tr>
+          <tr>
+            <td><strong>Convivialité hivernale</strong></td>
+            <td>Foyers extérieurs abrités, gradins chauffés par inertie solaire et éclairage chaud.</td>
+            <td>Mobiliers en bois massif et verre dépoli diffusant.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Références architecturales et inspirations québécoises</h2>
       <div class="grid-2">
         <figure>
-          <img src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=900&q=80" alt="Place publique enneigée en hiver">
-          <figcaption>Ambiance hivernale urbaine servant d'inspiration au projet. Source : <a href="https://unsplash.com/photos/52687d1bc55a" target="_blank" rel="noopener">Photographie libre de droits par Todd Diemer sur Unsplash</a>.</figcaption>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="Paysage nordique enneigé">
+          <figcaption>Gestion de la lumière rasante d'hiver sur les reliefs. Source : <a href="https://unsplash.com/photos/d120267933ba" target="_blank" rel="noopener">Benjamin Voros sur Unsplash</a>.</figcaption>
         </figure>
         <figure>
-          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80" alt="Architecture contemporaine et espace piéton">
-          <figcaption>Structuration des cheminements piétons et des volumes bâtis. Source : <a href="https://unsplash.com/photos/59663e0ac1ad" target="_blank" rel="noopener">Photographie libre de droits par Benjamin Davies sur Unsplash</a>.</figcaption>
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Façades contemporaines en verre et pierre">
+          <figcaption>Dialogue entre pierre minérale et parois vitrées réfléchissantes. Source : <a href="https://unsplash.com/photos/c627a92ad1ab" target="_blank" rel="noopener">Sean Pollock sur Unsplash</a>.</figcaption>
         </figure>
       </div>
-    </section>
-
-    <section class="card">
-      <h2>Comprendre le concours et l'architecture hivernale (Vidéo)</h2>
-      <p>Cette vidéo présente les enjeux de l'aménagement des espaces publics en milieu nordique et la manière dont l'architecture favorise la rencontre des habitants même par températures négatives :</p>
-      <div class="video-wrapper">
-        <iframe src="https://www.youtube.com/embed/5e0542c8a3Q" title="Architecture et urbanisme hivernal" allowfullscreen></iframe>
+      <div style="margin-top: 1.5rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+        <a href="index.html" class="btn">← Retour à l'accueil</a>
+        <a href="materiaux.html" class="btn">Page suivante : Les matériaux utilisés →</a>
       </div>
-      <p style="font-size: 0.85rem; color: var(--muted); margin-top: 0.75rem;">Source vidéo : <a href="https://www.youtube.com/" target="_blank" rel="noopener">Chaîne éducative Architecture & Urbanisme sur YouTube</a> (intégration officielle YouTube).</p>
-    </section>
-
-    <section class="card">
-      <h2>Fiche d'identité de l'élève auteur</h2>
-      <ul>
-        <li><strong>Auteur du site et du projet :</strong> Ferhat (alias GitHub : <code>Ferhat335</code>)</li>
-        <li><strong>Classe et établissement :</strong> Élève de Seconde — Lycée Blaise Pascal</li>
-        <li><strong>Discipline :</strong> Sciences Numériques et Technologie (SNT — Le Web) & Projet d'Architecture</li>
-        <li><strong>Ressources utiles :</strong> <a href="https://www.ordre-architectes.org/" target="_blank" rel="noopener">Ordre des Architectes</a> • <a href="https://www.caue.fr/" target="_blank" rel="noopener">Fédération Nationale des CAUE</a></li>
-      </ul>
-      <a href="concept.html" class="btn">Page suivante : Explorer le concept architectural →</a>
     </section>
   </main>
 
   <button id="back-to-top" title="Retour en haut">↑</button>
 
   <footer>
-    <p>Site réalisé par <strong>Ferhat</strong> (Élève de Seconde — Lycée Blaise Pascal) dans le cadre du cours de SNT et du <a href="https://www.concours-oscar.fr/" target="_blank" rel="noopener">Concours OSCAR</a>.</p>
+    <p>Projet conçu et rédigé par <strong>Ferhat</strong> • Lycée Blaise Pascal • <a href="https://www.concours-oscar.fr/" target="_blank" rel="noopener">Concours OSCAR</a>.</p>
   </footer>
 
   <script>
